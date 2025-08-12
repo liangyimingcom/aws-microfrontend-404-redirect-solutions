@@ -1,0 +1,95 @@
+# AWS credentials and config
+.aws/
+*.pem
+*.key
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+/var/log/
+
+# Backup files
+backup-*.js
+backup-*.json
+backup-*.py
+backup-*.conf
+/opt/backups/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Configuration files with sensitive data
+config.json
+secrets.json
+credentials.json
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Node.js (if any frontend tooling is added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
+
+# Nginx temp files
+/etc/nginx/sites-available/default.bak
+/etc/nginx/nginx.conf.bak
+
+# Systemd service backups
+/etc/systemd/system/*.service.bak

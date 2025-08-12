@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAA子目录 - 测试页面</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .info-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #ff6b6b;
+        }
+        .svg-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .svg-item {
+            text-align: center;
+            margin: 10px;
+        }
+        .svg-item h3 {
+            margin: 10px 0;
+            color: #ffeb3b;
+        }
+        .test-links {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .test-links h3 {
+            color: #4ecdc4;
+            margin-bottom: 15px;
+        }
+        .test-links a {
+            display: inline-block;
+            margin: 5px 10px;
+            padding: 8px 15px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .test-links a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        .timestamp {
+            text-align: center;
+            margin-top: 30px;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 AAA子目录测试页面</h1>
+        
+        <div class="info-box">
+            <h2>📍 当前位置</h2>
+            <p><strong>路径:</strong> /aaa/index.html</p>
+            <p><strong>功能:</strong> 这是AAA子目录的默认页面，用于测试子目录级404重定向功能</p>
+            <p><strong>重定向逻辑:</strong> 当访问/aaa/下不存在的文件时，会重定向到此页面</p>
+        </div>
+
+        <div class="svg-container">
+            <div class="svg-item">
+                <h3>17说明图标</h3>
+                <img src="img/17说明.2a2d8be7.svg" alt="17说明图标" width="200" height="200">
+                <p>文件路径: /aaa/img/17说明.2a2d8be7.svg</p>
+            </div>
+            <div class="svg-item">
+                <h3>放大图标</h3>
+                <img src="img/放大.317f1b30.svg" alt="放大图标" width="100" height="100">
+                <p>文件路径: /aaa/img/放大.317f1b30.svg</p>
+            </div>
+        </div>
+
+        <div class="test-links">
+            <h3>🧪 测试链接</h3>
+            <p>点击以下链接测试404重定向功能：</p>
+            <a href="/aaa/nonexistent.html">不存在的HTML文件</a>
+            <a href="/aaa/missing/page.html">不存在的子路径</a>
+            <a href="/aaa/test.js">不存在的JS文件</a>
+            <a href="/aaa/style.css">不存在的CSS文件</a>
+            <a href="/aaa/img/missing.png">不存在的图片</a>
+        </div>
+
+        <div class="info-box">
+            <h2>🔧 技术说明</h2>
+            <ul>
+                <li><strong>S3存储桶:</strong> poc-minimal-153705321444-eu-central-1</li>
+                <li><strong>代理服务:</strong> Nginx + Python Flask</li>
+                <li><strong>缓存TTL:</strong> 60秒</li>
+                <li><strong>重定向策略:</strong> 子目录级404重定向到/aaa/index.html</li>
+            </ul>
+        </div>
+
+        <div class="timestamp">
+            <p>页面创建时间: 2025-07-29 08:00:00 UTC</p>
+            <p>测试环境: AWS eu-central-1</p>
+        </div>
+    </div>
+
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                container.style.transition = 'all 0.8s ease';
+                container.style.opacity = '1';
+                container.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
